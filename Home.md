@@ -1,9 +1,9 @@
-### get a detailed rate.
+### Get a detailed rate.
 <code>ccrate = CurrencyCloud::Rate.detailed :buy_currency => 'GBP',:sell_currency => 'USD',:fixed_side => 'buy',:amount => "100"
 puts ccrate.client_rate
 </code>
 
-results in 
+results in
 
 <code>
 C:\Ruby26-x64\bin\ruby.exe -e $stdout.sync=true;$stderr.sync=true;load($0=ARGV.shift) C:/Users/Jason/source/CurrencyCloudTradeup/populateXERates.rb
@@ -12,14 +12,18 @@ C:\Ruby26-x64\bin\ruby.exe -e $stdout.sync=true;$stderr.sync=true;load($0=ARGV.s
 Process finished with exit code 0
 </code>
 
-use inspect to see the fields of the ccrate object
+**use inspect to see the fields of the ccrate object**
 
 <code>
 ccrate = CurrencyCloud::Rate.detailed :buy_currency => 'GBP',:sell_currency => 'USD',:fixed_side => 'buy',:amount => "100"
- puts ccrate.inspect
 </code>
 
-results in
+<code>
+puts ccrate.inspect
+</code>
+
+**results in**
+
 <code>
 C:\Ruby26-x64\bin\ruby.exe -e $stdout.sync=true;$stderr.sync=true;load($0=ARGV.shift) C:/Users/Jason/source/CurrencyCloudTradeup/populateXERates.rb
 
@@ -27,3 +31,6 @@ C:\Ruby26-x64\bin\ruby.exe -e $stdout.sync=true;$stderr.sync=true;load($0=ARGV.s
 
 Process finished with exit code 0
 </code>
+
+### Get multiple basic rates in one query
+coming soon
